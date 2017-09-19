@@ -6,5 +6,5 @@ O projeto está sendo desenvolvido no contexto de uma disciplina de [ADS/IFBA](h
 
 ### [Requisitos](https://github.com/manoelnetom/CES-web/wiki/Requisitos)
 
-### [Sprints](https://github.com/manoel/CES-web/wiki/Sprints)
+### [Sprints](https://github.com/manoelnetom/CES-web/wiki/Sprints)
 
