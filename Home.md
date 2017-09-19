@@ -4,7 +4,7 @@ O **CES** é um sistema mobile para **C**ontrole de **E**ntrada e **S**aída de 
 
 O projeto está sendo desenvolvido no contexto de uma disciplina de [ADS/IFBA](http://ads.ifba.edu.br/INF022) utilizando Qt/QML e DJango. Cada _sprint_ tem um líder que fica responsável por gerenciar as atividades do sprint entre os demais participantes.
 
-### [Requisitos](https://github.com/manoelnetom/CES/wiki/Requisitos)
+### [Requisitos](https://github.com/manoelnetom/CES-web/wiki/Requisitos)
 
-### [Sprints](https://github.com/manoel/CES/wiki/Sprints)
+### [Sprints](https://github.com/manoel/CES-web/wiki/Sprints)
 
