@@ -24,6 +24,7 @@
 
 * Tarefas:
    1. Cadastrar usuário
+
    2. Cadastrar grupo de usuário
 
 ## Sprint 3
@@ -37,6 +38,7 @@
 Período: 14/10/2017
 
 1.Layout Público
+
 2.Reservar objeto
 
 ## Sprint 5
