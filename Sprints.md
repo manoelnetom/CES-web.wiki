@@ -10,12 +10,22 @@
        - SENDO um administrador EU QUERO cadastrar um tipo de objeto PARA depois associá-lo a um objeto. De       forma que eu possa identificar a categoria a qual o objeto pertence.
 
       Cenário 1: Tipo de objeto não cadastrado no sistema
-      DADO QUE o administrador entra na tela de cadastro
+      DADO QUE o administrador está na tela de cadastro
       E insere o nome do tipo do objeto
       QUANDO apertar no botão “Salvar”
       ENTÃO O sistema deve exibir a mensagem informando “O Tipo de objeto <nome do objeto> foi adicionado com sucesso.
     
-     
+      Cenário 2: Tipo de objeto já existe no sistema
+      DADO QUE o administrador está na tela de cadastro
+      E insere o nome do tipo do objeto
+      QUANDO apertar no botão “Salvar”
+      ENTÃO O sistema deve exibir a mensagem informando “O Tipo de objeto <nome do objeto> já está cadastrado .
+     Cenário 3: Administrador não informa o nome do tipo de objeto
+      DADO QUE o administrador está na tela de cadastro
+      E não insere o nome do tipo do objeto
+      QUANDO apertar no botão “Salvar”
+      ENTÃO O sistema deve exibir a mensagem informando "O preenchimento do campo é obrigatório"
+
    2.Cadastrar Objeto:
      - Representa o objeto a ser reservado pelo usuario do sistema.Ex: chave do laboratório 05.
      - Possui os campos: id, tipo de objeto (FK), codigo, descricao.
