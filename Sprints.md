@@ -43,9 +43,14 @@
       E insere o código do objeto já existente no sistema
       QUANDO apertar no botão “Salvar”
       ENTÃO O sistema deve exibir a mensagem informando “O código informado já existe no sistema"
+      
+      - Teste de aceitação: 
 
+        - O administrador não pode cadastrar um objeto sem informar o código
+        - 
+    
    3.Layout Admin:
-     - Interface restrita ao administrador
+     - Melhorar interface do administrador
 
 ## Sprint 2:
 
