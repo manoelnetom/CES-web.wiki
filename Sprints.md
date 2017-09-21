@@ -28,6 +28,33 @@
       ENTÃO O sistema deve exibir a mensagem informando "O preenchimento do campo é obrigatório"
 
    2.Cadastrar Objeto:
+    - Descrição da tela de cadastro:
+       - SENDO um administrador EU QUERO cadastrar um objeto de um determinado tipo PARA posteriormente ser reservado por um usuário ou grupo de usuários.
+     
+      Cenário 1: Objeto não cadastrado no sistema
+      DADO QUE o administrador está na tela de cadastro de objeto
+      E insere o nome e código do objeto
+      E seleciona o tipo de objeto de uma lista 
+      QUANDO apertar no botão “Salvar”
+      ENTÃO O sistema deve exibir a mensagem informando “O objeto <nome do objeto> foi adicionado com sucesso.
+      
+      Cenário 2: Objeto não cadastrado no sistema de um tipo não pré-cadastrado
+      DADO QUE o administrador está na tela de cadastro de objeto
+      E verifica que o tipo de objeto desejado não está na lista
+      QUANDO apertar no botão “+”
+      ENTÃO O sistema deve exibir a tela de cadastro de tipo de objeto
+
+      Cenário 3: Código do objeto já existe no sistema
+      DADO QUE o administrador está na tela de cadastro de objeto
+      E insere o código do objeto já existente no sistema
+      QUANDO apertar no botão “Salvar”
+      ENTÃO O sistema deve exibir a mensagem informando “O código informado já existe no sistema"
+
+      Cenário 4: Administrador não informa o nome do tipo de objeto
+      DADO QUE o administrador está na tela de cadastro
+      E não insere o nome do tipo do objeto
+      QUANDO apertar no botão “Salvar”
+      ENTÃO O sistema deve exibir a mensagem informando "O preenchimento do campo é obrigatório"
      - Representa o objeto a ser reservado pelo usuario do sistema.Ex: chave do laboratório 05.
      - Possui os campos: id, tipo de objeto (FK), codigo, descricao.
 
