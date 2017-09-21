@@ -6,7 +6,9 @@
 * Historias:
 
     ES01.**Cadastrar Tipo de Objeto**
+
      Envolvidos: Alonso, Victor e Emanuel
+
      - Descrição da tela de cadastro:
        - SENDO um administrador EU QUERO cadastrar um tipo de objeto PARA depois associá-lo a um objeto. De       forma que eu possa identificar a categoria a qual o objeto pertence.
 
@@ -33,7 +35,9 @@
      
     
    ES02.**Cadastrar Objeto**:
+
      Envolvidos: Andreus, Alex e JRM
+
     * Descrição da tela de cadastro:
        - SENDO um administrador EU QUERO cadastrar um objeto de um determinado tipo PARA posteriormente estar diponível para reservado por um usuário ou grupo de usuários.
    
@@ -82,7 +86,9 @@
 
     ```      
    ES03.Layout Admin:
+
       Envolvidos: Helislana, Flávio e JRM
+
      - SENDO um administrador EU QUERO acesso fácil as funcionalidades do Sistema.
 
      * Critérios de aceitação:
