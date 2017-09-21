@@ -6,9 +6,17 @@
 * Tarefas:
 
     1.Cadastrar tipo objeto:
+     - Descrição da tela de cadastro:
+       - SENDO um administrador EU QUERO cadastrar um tipo de objeto PARA depois associá-lo a um objeto. De forma que eu possa identificar a categoria a qual o objeto pertence.
+      Cenário 1: Tipo de objeto não cadastrado no sistema
+      DADO QUE o administrador entra na tela de cadastro
+      E insere o nome do tipo do objeto
+      QUANDO apertar no botão “Salvar”
+      ENTÃO uma mensagem informando “CNPJ Inválido, por favor coloque um CNPJ válido.” deve ser exibida
+
      - Identifica o tipo/categoria do objeto que será reservado pelo usário. Ex: Mutilmidia, Chave
      - Possui os campos: nome
-       - O campo deve ser nome é obrigatorio.
+       - O campo nome é obrigatorio.
        - O campo nome deve ser unico.
 
    2.Cadastrar Objeto:
