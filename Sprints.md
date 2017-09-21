@@ -47,7 +47,6 @@
       - Teste de aceitação: 
 
         - O administrador não pode cadastrar um objeto sem informar o código
-        - 
     
    3.Layout Admin:
      - Melhorar interface do administrador
