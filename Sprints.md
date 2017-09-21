@@ -21,10 +21,14 @@
       QUANDO apertar no botão “Salvar”
       ENTÃO O sistema deve exibir a mensagem informando “O Tipo de objeto <nome do objeto> já está cadastrado"
 
+     - Teste de aceitação: 
+
+        - O administrador não pode cadastrar um objeto sem informar o nome
+    
    2.Cadastrar Objeto:
     - Descrição da tela de cadastro:
        - SENDO um administrador EU QUERO cadastrar um objeto de um determinado tipo PARA posteriormente ser reservado por um usuário ou grupo de usuários.
-     
+      
       Cenário 1: Objeto não cadastrado no sistema
       DADO QUE o administrador está na tela de cadastro de objeto
       E insere o nome e código do objeto
