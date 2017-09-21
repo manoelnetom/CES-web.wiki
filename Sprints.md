@@ -19,9 +19,9 @@
       DADO QUE o administrador está na tela de cadastro
       E insere o nome do tipo do objeto
       QUANDO apertar no botão “Salvar”
-      ENTÃO O sistema deve exibir a mensagem informando “O Tipo de objeto <nome do objeto> já está cadastrado 
+      ENTÃO O sistema deve exibir a mensagem informando “O Tipo de objeto <nome do objeto> já está cadastrado"
 
-     Cenário 3: Administrador não informa o nome do tipo de objeto
+      Cenário 3: Administrador não informa o nome do tipo de objeto
       DADO QUE o administrador está na tela de cadastro
       E não insere o nome do tipo do objeto
       QUANDO apertar no botão “Salvar”
