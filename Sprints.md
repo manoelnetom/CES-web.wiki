@@ -109,10 +109,10 @@
     DADO QUE é exibida a tela de cadastro de usuário 
     E informo o nome E o matricula E o e-mail
     E seleciono o perfil do usuário de uma lista
-    Ou informar o tipo de Aluno
-    Ou selecionar o departamento do Professor
-    Ou selecionar o setor do funcionário
-    E informar se usuário é administrador se o perfil for Funcionário
+    Ou informo o tipo de Aluno
+    Ou seleciono o departamento do Professor
+    Ou seleciono o setor do funcionário
+    OU informo se  o Funcionário é administrador
     QUANDO apertar no botão “Salvar”
     ENTÃO O sistema deve exibir a mensagem informando “O usuário <nome do usuário> foi adicionado com sucesso
     E deve gerar uma senha padrão (Usuario@ifba)
@@ -205,14 +205,35 @@
      DADO QUE é exibida a tela de cadastro de grupo de usuário 
      E informo o campo Nome que já está cadastrado no sistema
      QUANDO aperto em “Salvar” 
-     ENTÃO O sistema deve exibir a mensagem informando “O Nome do grupo de usuário já está cadastrado no sistema” 
+     ENTÃO O sistema deve exibir a mensagem informando “O Nome do grupo de usuário já está cadastrado no 
+     sistema” 
      E o cadastro do grupo de usuário não deve ser realizado.
- ```
+     ```
      ES03.**Editar Usuário**
-     SENDO eu um usuário EU QUERO editar os meus dados 
-     PARA que eu possa associá-lo a grupo que definirá suas permissões iniciais de acesso ao Sistema
-     
- 
+     SENDO um usuário EU QUERO editar os dados de usuário
+     PARA que eu possa manter as informações atualizadas
+     ```
+    Critério 1: Edição de usuário por um administrador - dados válidos
+    DADO QUE é exibida a tela de pesquisa de usuário
+    E informo a matricula ou o nome
+    E acesso os detalhes do usuário
+    Então o nome Ou o e-mail
+    OU seleciono o perfil do usuário de uma lista
+    Ou informo o tipo de Aluno
+    Ou seleciono o departamento do Professor
+    Ou seleciono o setor do funcionário
+    OU informo se  o Funcionário é administrador
+    QUANDO apertar no botão “Salvar”
+    ENTÃO O sistema deve exibir a mensagem informando “O  usuário <nome do usuário> foi atualizado com sucesso
+    E o cadastro do usuário deve ser realizado
+
+    Critério 1: Edição de usuário por um não administrador - dados válidos
+    DADO QUE clico no link para visualizar os detalhes dos meus dados
+    Então informo o nome Ou o e-mail
+    QUANDO apertar no botão “Salvar”
+    ENTÃO O sistema deve exibir a mensagem informando “O  usuário <nome do usuário> foi atualizado com sucesso
+    E o cadastro do usuário deve ser realizado
+
 ## Sprint 3
 
 * Deadline: 08/10/2017
