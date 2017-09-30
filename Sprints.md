@@ -99,7 +99,9 @@
 * Deadline: 02/10/2017
 
 * Tarefas:
+
      ES01.**Cadastrar Usuário**
+
      SENDO um administrador EU QUERO cadastrar um usuário 
      E definir o perfil deste usuário (aluno, professor, funcionário) 
      PARA que eu possa associá-lo a grupo que definirá suas permissões iniciais de acesso ao Sistema
@@ -185,6 +187,7 @@
     E o cadastro do usuário não deve ser realizado. 
     ```
     ES02 - SENDO um administrador EU QUERO cadastrar um grupo de usuário 
+
      PARA que eu possa em momento posterior adicionar participantes e definir as permissões de acesso ao sistema.
      ```  
     Critério 1: Cadastro grupo de usuário - Dados Válidos 
@@ -210,6 +213,7 @@
      E o cadastro do grupo de usuário não deve ser realizado.
      ```
      ES03.**Editar Usuário**
+
      SENDO um usuário EU QUERO editar os dados de usuário
      PARA que eu possa manter as informações atualizadas
      ```
