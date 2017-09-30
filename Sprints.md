@@ -101,6 +101,8 @@
 * Tarefas:
 
      ES01.**Cadastrar Usuário**
+     
+     Envolvidos:  Alex e Jonathan e Emanuel
 
      SENDO um administrador EU QUERO cadastrar um usuário 
      E definir o perfil deste usuário (aluno, professor, funcionário) 
@@ -152,14 +154,14 @@
     DADO QUE é exibida a tela de cadastro de usuário 
     E não informo o campo Email
     QUANDO aperto em “Salvar” 
-    ENTÃO O sistema deve exibir a mensagem informando “A email do usuário é obrigatório.” 
+    ENTÃO O sistema deve exibir a mensagem informando “A e-mail do usuário é obrigatório.” 
     E o cadastro do usuário não deve ser realizado. 
 
     Critério 7 – Email inválido
     DADO QUE é exibida a tela de cadastro de usuário 
     E informo o campo Email em formato inválido
     QUANDO aperto em “Salvar” 
-    ENTÃO O sistema deve exibir a mensagem informando “O email é inválido.” 
+    ENTÃO O sistema deve exibir a mensagem informando “O e-mail é inválido.” 
     E o cadastro do usuário não deve ser realizado. 
 
     Critério 8 – O tipo de aluno não informado para o Perfil Aluno
@@ -186,7 +188,7 @@
     ENTÃO O sistema deve exibir a mensagem informando “O setor para o perfil Funcionário é obrigatório.” 
     E o cadastro do usuário não deve ser realizado. 
     ```
-    ES02 **Cadastrar grupo de usuário**
+    ES02 - **Cadastrar grupo de usuário**
 
      Envolvidos: Alonso, Victor
 
@@ -215,8 +217,8 @@
      sistema” 
      E o cadastro do grupo de usuário não deve ser realizado.
      ```
-     ES03.**Editar Usuário**
-
+     ES03.**Editar Usuário** 
+     Envolvidos : Andreus e Helislana
      SENDO um usuário EU QUERO editar os dados de usuário
      PARA que eu possa manter as informações atualizadas
      ```
