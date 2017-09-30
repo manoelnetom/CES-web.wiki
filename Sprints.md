@@ -39,7 +39,7 @@
      Envolvidos: Andreus, Alex e JRM
 
     * Descrição da tela de cadastro:
-       - SENDO um administrador EU QUERO cadastrar um objeto de um determinado tipo PARA posteriormente estar diponível para reservado por um usuário ou grupo de usuários.
+       - SENDO um administrador EU QUERO cadastrar um objeto de um determinado tipo PARA posteriormente estar disponível para reservado por um usuário ou grupo de usuários.
    
     ```  
     Critério 1: Cadastro de Objetos de um tipo já existente no sistema - Dados Válidos 
@@ -99,10 +99,120 @@
 * Deadline: 02/10/2017
 
 * Tarefas:
-   1. Cadastrar usuário
+     ES01.**Cadastrar Usuário**
+     SENDO um administrador EU QUERO cadastrar um usuário 
+     E definir o perfil deste usuário (aluno, professor, funcionário) 
+     PARA que eu possa associá-lo a grupo que definirá suas permissões iniciais de acesso ao Sistema
 
-   2. Cadastrar grupo de usuário
+     ```  
+    Critério 1: Cadastro de usuário - Dados Válidos 
+    DADO QUE é exibida a tela de cadastro de usuário 
+    E informo o nome E o matricula E o e-mail
+    E seleciono o perfil do usuário de uma lista
+    Ou informar o tipo de Aluno
+    Ou selecionar o departamento do Professor
+    Ou selecionar o setor do funcionário
+    E informar se usuário é administrador se o perfil for Funcionário
+    QUANDO apertar no botão “Salvar”
+    ENTÃO O sistema deve exibir a mensagem informando “O usuário <nome do usuário> foi adicionado com sucesso
+    E deve gerar uma senha padrão (Usuario@ifba)
+    E o cadastro do usuário deve ser realizado
+    E deve associar ao grupo inicial referente ao seu perfil
+   
+    Critério 2: Matricula já existe no sistema
+    DADO QUE é exibida a tela de cadastro de usuário
+    E informa o campo matricula cujo valor já existe no sistema
+    QUANDO apertar no botão “Salvar”
+    ENTÃO O sistema deve exibir a mensagem informando “A matricula informada já existe no sistema"
 
+    Critério 3 – Nome não informado 
+    DADO QUE é exibida a tela de cadastro de usuário 
+    E não informo o campo Nome
+    QUANDO aperto em “Salvar” 
+    ENTÃO O sistema deve exibir a mensagem informando “O Nome do usuário é obrigatório.” 
+    E o cadastro do usuário não deve ser realizado. 
+
+    Critério 4 – Matricula não informada
+    DADO QUE é exibida a tela de cadastro de usuário 
+    E não informo o campo Matricula
+    QUANDO aperto em “Salvar” 
+    ENTÃO O sistema deve exibir a mensagem informando “A matricula do usuário é obrigatório.” 
+    E o cadastro do usuário não deve ser realizado. 
+
+    Critério 5 – O perfil não informado
+    DADO QUE é exibida a tela de cadastro de usuário 
+    E não seleciono o perfil
+    QUANDO aperto em “Salvar” 
+    ENTÃO O sistema deve exibir a mensagem informando “O perfil do usuário é obrigatório.” 
+    E o cadastro do usuário não deve ser realizado. 
+
+    Critério 6 – Email não informado
+    DADO QUE é exibida a tela de cadastro de usuário 
+    E não informo o campo Email
+    QUANDO aperto em “Salvar” 
+    ENTÃO O sistema deve exibir a mensagem informando “A email do usuário é obrigatório.” 
+    E o cadastro do usuário não deve ser realizado. 
+
+    Critério 7 – Email inválido
+    DADO QUE é exibida a tela de cadastro de usuário 
+    E informo o campo Email em formato inválido
+    QUANDO aperto em “Salvar” 
+    ENTÃO O sistema deve exibir a mensagem informando “O email é inválido.” 
+    E o cadastro do usuário não deve ser realizado. 
+
+    Critério 8 – O tipo de aluno não informado para o Perfil Aluno
+    DADO QUE é exibida a tela de cadastro de usuário 
+    E seleciono o perfil Aluno
+    E não seleciono o tipo de usuário
+    QUANDO aperto em “Salvar” 
+    ENTÃO O sistema deve exibir a mensagem informando “O tipo de usuário para o perfil aluno é obrigatório.” 
+    E o cadastro do usuário não deve ser realizado. 
+
+    Critério 9 – O departamento não informado para o Perfil Professor
+    DADO QUE é exibida a tela de cadastro de usuário 
+    E seleciono o perfil Professor
+    E não seleciono o departamento
+    QUANDO aperto em “Salvar” 
+    ENTÃO O sistema deve exibir a mensagem informando “O departamento para o perfil professor é obrigatório.” 
+    E o cadastro do usuário não deve ser realizado. 
+
+    Critério 10 – O setor não informado para o Perfil Funcionário
+    DADO QUE é exibida a tela de cadastro de usuário 
+    E seleciono o perfil Funcionário
+    E não seleciono o setor
+    QUANDO aperto em “Salvar” 
+    ENTÃO O sistema deve exibir a mensagem informando “O setor para o perfil Funcionário é obrigatório.” 
+    E o cadastro do usuário não deve ser realizado. 
+    ```
+    ES02 - SENDO um administrador EU QUERO cadastrar um grupo de usuário 
+     PARA que eu possa em momento posterior adicionar participantes e definir as permissões de acesso ao sistema.
+     ```  
+    Critério 1: Cadastro grupo de usuário - Dados Válidos 
+    DADO QUE é exibida a tela de cadastro de grupo de usuário 
+    E informo o nome
+    QUANDO apertar no botão “Salvar”
+    ENTÃO O sistema deve exibir a mensagem informando “O grupo de usuário <nome do grupo do usuário> foi adicionado com sucesso
+    E o cadastro do grupo usuário deve ser realizado
+
+     Critério 2 – Nome não informado 
+     DADO QUE é exibida a tela de cadastro de grupo de usuário 
+     E não informo o campo Nome
+     QUANDO aperto em “Salvar” 
+     ENTÃO O sistema deve exibir a mensagem informando “O Nome do grupo de usuário é obrigatório.” 
+     E o cadastro do grupo de usuário não deve ser realizado.
+
+     Critério 2 – Nome já cadastrado no sistema
+     DADO QUE é exibida a tela de cadastro de grupo de usuário 
+     E informo o campo Nome que já está cadastrado no sistema
+     QUANDO aperto em “Salvar” 
+     ENTÃO O sistema deve exibir a mensagem informando “O Nome do grupo de usuário já está cadastrado no sistema” 
+     E o cadastro do grupo de usuário não deve ser realizado.
+ ```
+     ES03.**Editar Usuário**
+     SENDO eu um usuário EU QUERO editar os meus dados 
+     PARA que eu possa associá-lo a grupo que definirá suas permissões iniciais de acesso ao Sistema
+     
+ 
 ## Sprint 3
 
 * Deadline: 08/10/2017
