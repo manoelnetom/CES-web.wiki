@@ -186,8 +186,11 @@
     ENTÃO O sistema deve exibir a mensagem informando “O setor para o perfil Funcionário é obrigatório.” 
     E o cadastro do usuário não deve ser realizado. 
     ```
-    ES02 - SENDO um administrador EU QUERO cadastrar um grupo de usuário 
+    ES02 **Cadastrar grupo de usuário**
 
+     Envolvidos: Alonso, Victor
+
+    SENDO um administrador EU QUERO cadastrar um grupo de usuário 
      PARA que eu possa em momento posterior adicionar participantes e definir as permissões de acesso ao sistema.
      ```  
     Critério 1: Cadastro grupo de usuário - Dados Válidos 
@@ -227,6 +230,7 @@
     Ou seleciono o departamento do Professor
     Ou seleciono o setor do funcionário
     OU informo se  o Funcionário é administrador
+    OU desativo o usuario
     QUANDO apertar no botão “Salvar”
     ENTÃO O sistema deve exibir a mensagem informando “O  usuário <nome do usuário> foi atualizado com sucesso
     E o cadastro do usuário deve ser realizado
@@ -239,6 +243,19 @@
     E o cadastro do usuário deve ser realizado
 
     ```
+    ES04 **Desativar um grupo de usuário**
+    SENDO um administrador EU QUERO inativar um grupo de usuário 
+    PARA que os participantes não consigam mais ter acesso a determinadas permissões
+
+    ```
+    Critério 1: Desativar um grupo - Dados Validos
+    DADO QUE é exibida a tela de pesquisa de grupos de usuários
+    E informo a matricula ou o nome do usuário ou o nome do grupo
+    E acesso os detalhes de um grupo
+    ENTÃO O sistema deve exibir a mensagem informando "O grupo <Nome do grupo> foi desativado com sucesso"
+    
+     ```
+
 ## Sprint 3
 
 * Deadline: 08/10/2017
