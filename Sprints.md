@@ -227,13 +227,14 @@
     ENTÃO O sistema deve exibir a mensagem informando “O  usuário <nome do usuário> foi atualizado com sucesso
     E o cadastro do usuário deve ser realizado
 
-    Critério 1: Edição de usuário por um não administrador - dados válidos
+    Critério 2: Edição de usuário por um não administrador - dados válidos
     DADO QUE clico no link para visualizar os detalhes dos meus dados
     Então informo o nome Ou o e-mail
     QUANDO apertar no botão “Salvar”
     ENTÃO O sistema deve exibir a mensagem informando “O  usuário <nome do usuário> foi atualizado com sucesso
     E o cadastro do usuário deve ser realizado
 
+    ```
 ## Sprint 3
 
 * Deadline: 08/10/2017
