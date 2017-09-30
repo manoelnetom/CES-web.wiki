@@ -1,6 +1,7 @@
 [[Home](https://github.com/manoelnetom/CES-web/wiki)]
 * Líder: Helis Freitas
-ES00 : Sistema de Controle de Movimentação de Recursos
+
+ES00 : **Sistema de Controle de Movimentação de Recursos**
 
 O Sistema será desenvolvido para o uso de técnicos administrativos, professores e alunos especiais que poderão 
 registrar a retirada e devolução de recursos. O sistema deve oferecer funções de gerenciamento de usuários e recursos e controle de acesso de forma a permitir que os usuários retirem apenas recursos pelos quais foram-lhe previamente concedidos autorização.
