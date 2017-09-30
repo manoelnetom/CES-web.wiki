@@ -246,6 +246,9 @@
 
     ```
     ES04 **Desativar um grupo de usuário**
+
+    Envolvidos: Alonso, Victor
+
     SENDO um administrador EU QUERO inativar um grupo de usuário 
     PARA que os participantes não consigam mais ter acesso a determinadas permissões
 
