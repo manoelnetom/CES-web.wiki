@@ -275,6 +275,71 @@ realizar
 
   1. Adicionar permissão Objeto x grupo de usuário
 
+ES01.Cadastro de Permissões
+SENDO um administrador EU QUERO criar permissões E associar objetos PARA que eu possa definir quais grupos de usuários terão permissão de acesso estes objetos.
+
+Critério 1: Cadastro de Permissão associando a grupos E objetos existentes - Dados Válidos 
+DADO QUE é exibida a tela de cadastro de permissão 
+E informo a descrição
+E informo o grupo
+E informo o objeto
+QUANDO apertar no botão “Salvar”
+ENTÃO O sistema deve exibir a mensagem informando “A permissão <nome do permissão> foi adicionado com sucesso.
+E o cadastro da Permissão deve ser realizado.
+
+Critério 2: Descrição já existente 
+DADO QUE é exibida a tela de permissão
+E informa o campo descrição cujo valor já existe no sistema
+QUANDO apertar no botão “Salvar”
+ENTÃO O sistema deve exibir a mensagem informando “A descrição informada já existe no sistema"
+
+Critério 3: Descrição não informada
+DADO QUE é exibida a tela de permissão
+E não informo o campo Descrição
+QUANDO apertar no botão “Salvar”
+ENTÃO O sistema deve exibir a mensagem informando “A descrição deve ser informada"
+
+Critério 4 – Permissão sem objeto associado 
+DADO QUE é exibida a tela de permissão
+E não informo o campo Objeto
+QUANDO aperto em “Salvar” 
+ENTÃO O sistema deve exibir a mensagem informando “O Objeto da permissão é obrigatório.” 
+E o cadastro da permissão não deve ser realizado.
+
+ES02.Associar Permissão a Grupo
+SENDO um administrador EU QUERO associar permissões a grupos PARA que eu possa definir quais grupos de usuários terão permissão de acesso estes objetos.
+
+Critério 1: Cadastro de Associação de Grupos e permissões  associando a grupos E permissões existentes - Dados Válidos 
+DADO QUE é exibida a tela de cadastro de permissão 
+E informo a descrição
+E informo o grupo
+E informo a permissão
+QUANDO apertar no botão “Salvar”
+ENTÃO O sistema deve exibir a mensagem informando “A associação de Grupos e permissões <nome da associação> foi adicionado com sucesso.
+E o cadastro da Associação deve ser realizado.
+
+
+Critério 2: Associação já existente 
+DADO QUE é exibida a tela de associação
+E informa o grupo
+E informo a permissão ja associada ao grupo
+QUANDO apertar no botão “Salvar”
+ENTÃO O sistema deve exibir a mensagem informando “A permissão informada já está associada ao grupo"
+
+Critério 3: Grupo não informado
+DADO QUE é exibida a tela de associação
+E não informo o campo Grupo
+QUANDO apertar no botão “Salvar”
+ENTÃO O sistema deve exibir a mensagem informando “O Grupo deve ser informada"
+
+Critério 4: Descrição não informada
+DADO QUE é exibida a tela de permissão
+E não informo o campo Permissão
+QUANDO apertar no botão “Salvar”
+ENTÃO O sistema deve exibir a mensagem informando “A Permissão deve ser informada"
+
+
+
 ## Sprint 4
 
 Período: 14/10/2017
