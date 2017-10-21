@@ -1,7 +1,7 @@
 [[Home](https://github.com/manoelnetom/CES-web/wiki)]
 * Líder: Helis Freitas
 
-ES00 : **Sistema de Controle de Movimentação de Recursos**
+ES00 : **Sistema de Controle de Entrada e Saída de Objetos**
 
 O Sistema será desenvolvido para o uso de técnicos administrativos, professores e alunos especiais que poderão 
 registrar a retirada e devolução de recursos. O sistema deve oferecer funções de gerenciamento de usuários e recursos e controle de acesso de forma a permitir que os usuários retirem apenas recursos pelos quais foram-lhe previamente concedidos autorização.
@@ -20,7 +20,6 @@ SENDO um usuario EU QUERO cadastrar um tipo de objeto PARA depois associá-lo a 
 
 Pré-condição: O usuário deve estar autenticado e possuir permissão de adicionar novos tipos de objetos
    
-  ```
       Critério 1: Cadastro de Tipo de Objetos - Dados Válidos
       DADO QUE é exibida a tela de cadastro de tipo de objeto 
       E informo o campo nome
@@ -41,17 +40,17 @@ Pré-condição: O usuário deve estar autenticado e possuir permissão de adici
       QUANDO aperto em “Salvar” 
       ENTÃO O sistema deve exibir a mensagem informando “O Nome do tipo de objeto é obrigatório.” 
       E o cadastro do Tipo de Objeto não deve ser realizado. 
+      
      
-     ```
-   ES02.**Cadastrar Objeto**:
+ ES02.**Cadastrar Objeto**:
 
-     Envolvidos: Andreus, Alex e JRM
+  Envolvidos: Andreus, Alex e JRM
 
-       - SENDO um usuario EU QUERO cadastrar um objeto de um determinado tipo PARA posteriormente estar disponível para reservado por um usuário ou grupo de usuários.
+  SENDO um usuario EU QUERO cadastrar um objeto de um determinado tipo PARA posteriormente estar disponível para reservado por um usuário ou grupo de usuários.
 
-       Pré-condição: O usuário deve estar autenticado e possuir permissão de adicionar novos objetos
+  Pré-condição: O usuário deve estar autenticado e possuir permissão de adicionar novos objetos
 
-    ```  
+
     Critério 1: Cadastro de Objetos de um tipo já existente no sistema - Dados Válidos 
     DADO QUE é exibida a tela de cadastro de objeto 
     E informo o nome e código do objeto
@@ -94,14 +93,14 @@ Pré-condição: O usuário deve estar autenticado e possuir permissão de adici
     ENTÃO O sistema deve exibir a mensagem informando “O Tipo do Objeto é obrigatório.” 
     E o cadastro do Objeto não deve ser realizado.
 
-    ```      
-   ES03.Layout Admin:
+     
+ES03.Layout Admin:
 
-      Envolvidos: Helislana, Flávio e JRM
+  Envolvidos: Helislana, Flávio e JRM
 
-     - SENDO um administrador EU QUERO acesso fácil as funcionalidades do Sistema.
+ SENDO um administrador EU QUERO acesso fácil as funcionalidades do Sistema.
 
-     * Critérios de aceitação:
+ * Critérios de aceitação:
      
 
 ## Sprint 2:
@@ -110,17 +109,16 @@ Pré-condição: O usuário deve estar autenticado e possuir permissão de adici
 
 * Tarefas:
 
-     ES01.**Cadastrar Usuário**
-     
-     Envolvidos:  Alex e Jonathan e Emanuel
-     
-     SENDO um usuário EU QUERO cadastrar um usuário 
-     de acordo com seu perfil (aluno, professor, funcionário) 
-     PARA que o sistema possa  definir posteriormente suas permissões iniciais de acesso ao Sistema
-     
-     Pré-condição: O usuário deve estar autenticado e possuir permissão de adicionar novos usuários
+ ES01.**Cadastrar Usuário**
+ 
+ Envolvidos:  Alex e Jonathan e Emanuel
+ 
+ SENDO um usuário EU QUERO cadastrar um usuário 
+ de acordo com seu perfil (aluno, professor, funcionário) 
+ PARA que o sistema possa  definir posteriormente suas permissões iniciais de acesso ao Sistema
+ 
+ Pré-condição: O usuário deve estar autenticado e possuir permissão de adicionar novos usuários
 
-     ```  
     Critério 1: Cadastro de usuário - Dados Válidos 
     DADO QUE é exibida a tela de cadastro de usuário 
     E informo o nome E o matricula E o e-mail
@@ -199,17 +197,16 @@ Pré-condição: O usuário deve estar autenticado e possuir permissão de adici
     QUANDO aperto em “Salvar” 
     ENTÃO O sistema deve exibir a mensagem informando “O setor para o perfil Funcionário é obrigatório.” 
     E o cadastro do usuário não deve ser realizado. 
-    ```
-    ES02 - **Cadastrar grupo de usuário**
 
-    Envolvidos: Alonso, Victor
+ES02 - **Cadastrar grupo de usuário**
 
-    - SENDO um usuario EU QUERO cadastrar um grupo de usuário 
-    PARA que eu possa em momento posterior adicionar participantes e definir as permissões de acesso ao sistema.
+Envolvidos: Alonso, Victor
 
-      --Pré-condição: O usuário deve estar autenticado e possuir permissão de adicionar novos grupos de usuários
+SENDO um usuario EU QUERO cadastrar um grupo de usuário 
+PARA que eu possa em momento posterior adicionar participantes e definir as permissões de acesso ao sistema.
 
-     ```  
+Pré-condição: O usuário deve estar autenticado e possuir permissão de adicionar novos grupos de usuários
+  
     Critério 1: Cadastro grupo de usuário - Dados Válidos 
     DADO QUE é exibida a tela de cadastro de grupo de usuário 
     E informo o nome
@@ -217,31 +214,30 @@ Pré-condição: O usuário deve estar autenticado e possuir permissão de adici
     ENTÃO O sistema deve exibir a mensagem informando “O grupo de usuário <nome do grupo do usuário> foi adicionado com sucesso
     E o cadastro do grupo usuário deve ser realizado
 
-     Critério 2 – Nome não informado 
-     DADO QUE é exibida a tela de cadastro de grupo de usuário 
-     E não informo o campo Nome
-     QUANDO aperto em “Salvar” 
-     ENTÃO O sistema deve exibir a mensagem informando “O Nome do grupo de usuário é obrigatório.” 
-     E o cadastro do grupo de usuário não deve ser realizado.
+   Critério 2 – Nome não informado 
+   DADO QUE é exibida a tela de cadastro de grupo de usuário 
+   E não informo o campo Nome
+   QUANDO aperto em “Salvar” 
+   ENTÃO O sistema deve exibir a mensagem informando “O Nome do grupo de usuário é obrigatório.” 
+   E o cadastro do grupo de usuário não deve ser realizado.
 
-     Critério 2 – Nome já cadastrado no sistema
-     DADO QUE é exibida a tela de cadastro de grupo de usuário 
-     E informo o campo Nome que já está cadastrado no sistema
-     QUANDO aperto em “Salvar” 
-     ENTÃO O sistema deve exibir a mensagem informando “O Nome do grupo de usuário já está cadastrado no 
-     sistema” 
-     E o cadastro do grupo de usuário não deve ser realizado.
-     ```
-     ES03.**Editar Usuário** 
+   Critério 2 – Nome já cadastrado no sistema
+   DADO QUE é exibida a tela de cadastro de grupo de usuário 
+   E informo o campo Nome que já está cadastrado no sistema
+   QUANDO aperto em “Salvar” 
+   ENTÃO O sistema deve exibir a mensagem informando “O Nome do grupo de usuário já está cadastrado no 
+   sistema” 
+   E o cadastro do grupo de usuário não deve ser realizado.
+    
+ ES03.**Editar Usuário** 
 
-     Envolvidos : Andreus e Helislana
+ Envolvidos : Andreus e Helislana
 
-     SENDO um usuário EU QUERO editar os dados de usuário
-     PARA que eu possa manter as informações atualizadas
+ SENDO um usuário EU QUERO editar os dados de usuário
+ PARA que eu possa manter as informações atualizadas
 
-     Pré-condição: O usuário deve estar autenticado e possuir permissão de editar os dados de usuário
+ Pré-condição: O usuário deve estar autenticado e possuir permissão de editar os dados de usuário
 
-     ```
     Critério 1: Edição de usuário - dados válidos
     DADO QUE é exibida a tela de pesquisa de usuário
     E informo a matricula ou o nome
@@ -264,16 +260,15 @@ Pré-condição: O usuário deve estar autenticado e possuir permissão de adici
     ENTÃO O sistema deve exibir a mensagem informando “O  usuário <nome do usuário> foi atualizado com sucesso
     E o cadastro do usuário deve ser realizado
 
-    ```
-    ES04 **Desativar um grupo de usuário**
 
-    Envolvidos: Alonso, Victor
+ES04 **Desativar um grupo de usuário**
 
-    SENDO um administrador EU QUERO inativar um grupo de usuário 
-    PARA que os participantes não consigam mais ter acesso a determinadas permissões
+Envolvidos: Alonso, Victor
 
-    Pré-condição: O usuário deve estar autenticado e possuir permissão de desativar um grupo de usuário
-    ```
+SENDO um funcionario EU QUERO inativar um grupo de usuário 
+PARA que os participantes não consigam mais ter acesso a determinadas permissões
+
+Pré-condição: O usuário deve estar autenticado e possuir permissão de desativar um grupo de usuário
     Critério 1: Desativar um grupo - Dados Validos
     DADO QUE é exibida a tela de pesquisa de grupos de usuários
     E informo a matricula ou o nome do usuário ou o nome do grupo
@@ -288,15 +283,16 @@ Pré-condição: O usuário deve estar autenticado e possuir permissão de adici
 
   1. Adicionar grupo de Objeto x grupo de usuário
 
-   ES01 - **Cadastrar grupo de objeto**
+ES01 - **Cadastrar grupo de objeto**
 
-    Envolvidos:
-    SENDO um funcionario EU QUERO cadastrar um grupo de objeto 
-    PARA que eu possa em momento posterior definir que será permitido acesso a todos os objetos que pertencem ao grupo
+Envolvidos:
 
-    Campos: nome
-    Pré-condição: O usuário deve estar autenticado e possuir permissão de adicionar novos grupos de objetos
-    
+SENDO um funcionario EU QUERO cadastrar um grupo de objeto 
+PARA que eu possa em momento posterior definir que será permitido acesso a todos os objetos que pertencem ao grupo
+
+Campos: nome
+Pré-condição: O usuário deve estar autenticado e possuir permissão de adicionar novos grupos de objetos
+
      ```  
     Critério 1: Cadastro grupo de usuário - Dados Válidos 
     DADO QUE é exibida a tela de cadastro de grupo de objeto
@@ -319,14 +315,12 @@ Pré-condição: O usuário deve estar autenticado e possuir permissão de adici
      ENTÃO O sistema deve exibir a mensagem informando “O Nome do grupo de objeto já está cadastrado no 
      sistema” 
      E o cadastro do grupo de objeto não deve ser realizado.
-     ```
-```
+     
 
 ES02.Definir acessos de um usuario
 
 SENDO um funcionário EU QUERO definir quais os objetos que um usuario pode acessar PARA que, em momento oportuno, um usario veja quais objetos ele pode solicitar.
 
-```
 Critério 1: Definindo acessos - Dados Válidos 
 DADO QUE é exibida a tela de cadastro de grupo de usario
 E seleciono um grupo de objetos
@@ -334,24 +328,26 @@ QUANDO apertar no botão “Salvar”
 ENTÃO O sistema deve exibir a mensagem informando que o grupo de objeto foi adicionado com sucesso.
 E o cadastro da acesso deve ser realizado.
 
-```
-
 
 ## Sprint 4
 
 Período: 14/10/2017
 
 1.Layout Público
+
 ES01 - **Login publico**
+
      Como usuário externo, devo conseguir logar no sistema para ter acesso as suas funcionalidades.    
 
 ES02 - **Associar Permissoes iniciais de usuario**
+
      Como programador Eu quero definir as permissoes de acesso de um usuário ao sistema no momento de seu cadastro. 
      
      - Permissões iniciais de acesso
          Aluno - Reservar, Retirar um objeto, Editar suas informações de usuário
          Professor - Reservar, Retirar/Devolver um objeto; Ver detalhes da Movimentação do objeto, Cancelar uma reserva.
          Funcionario - adicionar, remover um usuario;adicionar, remover um grupo de usuario e adicionar um usuario ao grupo; adicionar, editar, remover um objeto; ;adicionar, remover um grupo de objeto e adicionar um objeto ao grupo;Definir acessos aos objetos; reservar , Retirar/Devolver um objeto; Ver detalhes da Movimentação do objeto, Cancelar uma reserva.
+
 
 2.Reservar objeto
 
