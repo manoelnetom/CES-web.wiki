@@ -334,13 +334,12 @@ SENDO um funcionário EU QUERO definir quais os objetos que um usuario pode aces
 
 Período: 14/10/2017
 
-1.Layout Público
-
   ES01 - **Login publico**
 
   Envolvidos: Helislana Freitas,Alonso,Alex,Vitor,Emanuel,Andreus,Jonantan,Flávio 
 
   Como usuário externo, devo conseguir logar no sistema para ter acesso as suas funcionalidades.    
+
 
   ES02 - **Associar Permissoes iniciais de usuario**
 
@@ -354,9 +353,11 @@ Período: 14/10/2017
          Funcionario - adicionar, remover um usuario;adicionar, remover um grupo de usuario e adicionar um usuario ao grupo; adicionar, editar, remover um objeto; ;adicionar, remover um grupo de objeto e adicionar um objeto ao grupo;Definir acessos aos objetos; reservar , Retirar/Devolver um objeto; Ver detalhes da Movimentação do objeto, Cancelar uma reserva.
 
 
-2. ES01  **Reservar objeto**
+ ES03  **Reservar objeto**
 
-  Como um usuario atenticado no sistema Eu quero poder fazer uma reserva de um objeto.
+ Envolvidos: Helislana Freitas,Alonso,Alex,Vitor,Emanuel,Andreus,Jonantan,Flávio 
+
+ Como um usuario atenticado no sistema Eu quero poder fazer uma reserva de um objeto.
 
    Regras:
 
