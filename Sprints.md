@@ -336,12 +336,16 @@ Período: 14/10/2017
 
   ES01 - **Login publico**
 
+  Envolvidos: Helislana Freitas,Alonso,Alex,Vitor,Emanuel,Andreus,Jonantan,Flávio 
+
   Como usuário externo, devo conseguir logar no sistema para ter acesso as suas funcionalidades.    
 
   ES02 - **Associar Permissoes iniciais de usuario**
 
   Como programador Eu quero definir as permissoes de acesso de um usuário ao sistema no momento de seu cadastro. 
-       
+      
+    Envolvidos: Helislana Freitas,Vitor,Emanuel
+
      - Permissões iniciais de acesso
          Aluno - Reservar, Retirar um objeto, Editar suas informações de usuário
          Professor - Reservar, Retirar/Devolver um objeto; Ver detalhes da Movimentação do objeto, Cancelar uma reserva.
