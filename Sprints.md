@@ -285,7 +285,7 @@ Pré-condição: O usuário deve estar autenticado e possuir permissão de desat
 
 ES01 - **Cadastrar grupo de objeto**
 
-Envolvidos:
+Envolvidos: Helislana Freitas,Alonso,Alex,Vitor,Emanuel,Andreus,Jonantan,Flávio 
 
 SENDO um funcionario EU QUERO cadastrar um grupo de objeto 
 PARA que eu possa em momento posterior definir que será permitido acesso a todos os objetos que pertencem ao grupo
@@ -318,6 +318,8 @@ Pré-condição: O usuário deve estar autenticado e possuir permissão de adici
 
 ES02.Definir acessos de um usuario
 
+Envolvidos: Helislana Freitas,Alonso,Alex,Vitor,Emanuel,Andreus,Jonantan,Flávio 
+
 SENDO um funcionário EU QUERO definir quais os objetos que um usuario pode acessar PARA que, em momento oportuno, um usario veja quais objetos ele pode solicitar.
 
     Critério 1: Definindo acessos - Dados Válidos 
@@ -342,10 +344,10 @@ Período: 14/10/2017
 
   ES02 - **Associar Permissoes iniciais de usuario**
 
+  Envolvidos: Helislana Freitas,Vitor,Emanuel
+
   Como programador Eu quero definir as permissoes de acesso de um usuário ao sistema no momento de seu cadastro. 
       
-    Envolvidos: Helislana Freitas,Vitor,Emanuel
-
      - Permissões iniciais de acesso
          Aluno - Reservar, Retirar um objeto, Editar suas informações de usuário
          Professor - Reservar, Retirar/Devolver um objeto; Ver detalhes da Movimentação do objeto, Cancelar uma reserva.
@@ -353,6 +355,13 @@ Período: 14/10/2017
 
 
 2.Reservar objeto
+   Como um usuario atenticado no sistema Eu quero poder fazer uma reserva de um objeto.
+
+   Regras:
+    1. O usuario só pode reservar um objeto que tenha direitos de acesso.
+    2. O objeto que já tem uma reserva não pode ser reservado novamente.
+    3. O objeto deve está disponível.
+    4. O usario deve indicar o objeto que deseja reservar e informar a data e hora da reserva.
 
 ## Sprint 5
 
@@ -361,6 +370,8 @@ Período: 14/10/2017
 1.Confirmar Retirada
 
 2.Confirmar Devolução
+
+2.Cancelar Reserva
 
 ## Sprint 6
 
