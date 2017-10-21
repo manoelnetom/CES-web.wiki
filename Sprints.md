@@ -214,20 +214,21 @@ Pré-condição: O usuário deve estar autenticado e possuir permissão de adici
     ENTÃO O sistema deve exibir a mensagem informando “O grupo de usuário <nome do grupo do usuário> foi adicionado com sucesso
     E o cadastro do grupo usuário deve ser realizado
 
-   Critério 2 – Nome não informado 
-   DADO QUE é exibida a tela de cadastro de grupo de usuário 
-   E não informo o campo Nome
-   QUANDO aperto em “Salvar” 
-   ENTÃO O sistema deve exibir a mensagem informando “O Nome do grupo de usuário é obrigatório.” 
-   E o cadastro do grupo de usuário não deve ser realizado.
+    Critério 2 – Nome não informado 
+    DADO QUE é exibida a tela de cadastro de grupo de usuário 
+    E não informo o campo Nome
+    QUANDO aperto em “Salvar” 
+    ENTÃO O sistema deve exibir a mensagem informando “O Nome do grupo de usuário é obrigatório.” 
+    E o cadastro do grupo de usuário não deve ser realizado.
 
-   Critério 2 – Nome já cadastrado no sistema
-   DADO QUE é exibida a tela de cadastro de grupo de usuário 
-   E informo o campo Nome que já está cadastrado no sistema
-   QUANDO aperto em “Salvar” 
-   ENTÃO O sistema deve exibir a mensagem informando “O Nome do grupo de usuário já está cadastrado no 
-   sistema” 
-   E o cadastro do grupo de usuário não deve ser realizado.
+    Critério 2 – Nome já cadastrado no sistema
+    DADO QUE é exibida a tela de cadastro de grupo de usuário 
+    E informo o campo Nome que já está cadastrado no sistema
+    QUANDO aperto em “Salvar” 
+    ENTÃO O sistema deve exibir a mensagem informando “O Nome do grupo de usuário já está cadastrado no 
+    sistema” 
+    E o cadastro do grupo de usuário não deve ser realizado.
+    
     
  ES03.**Editar Usuário** 
 
@@ -292,39 +293,39 @@ PARA que eu possa em momento posterior definir que será permitido acesso a todo
 Campos: nome
 Pré-condição: O usuário deve estar autenticado e possuir permissão de adicionar novos grupos de objetos
 
-  Critério 1: Cadastro grupo de usuário - Dados Válidos 
-  DADO QUE é exibida a tela de cadastro de grupo de objeto
-  E informo o nome
-  QUANDO apertar no botão “Salvar”
-  ENTÃO O sistema deve exibir a mensagem informando “O grupo de usuário <nome do grupo do objeto> foi adicionado com sucesso
-  E o cadastro do grupo objeto deve ser realizado
+    Critério 1: Cadastro grupo de usuário - Dados Válidos 
+    DADO QUE é exibida a tela de cadastro de grupo de objeto
+    E informo o nome
+    QUANDO apertar no botão “Salvar”
+    ENTÃO O sistema deve exibir a mensagem informando “O grupo de usuário <nome do grupo do objeto> foi adicionado com sucesso
+    E o cadastro do grupo objeto deve ser realizado
 
-  Critério 2 – Nome não informado 
-  DADO QUE é exibida a tela de cadastro de grupo de objeto 
-  E não informo o campo Nome
-  QUANDO aperto em “Salvar” 
-  ENTÃO O sistema deve exibir a mensagem informando “O Nome do grupo de objeto é obrigatório.” 
-  E o cadastro do grupo de objeto não deve ser realizado.
+    Critério 2 – Nome não informado 
+    DADO QUE é exibida a tela de cadastro de grupo de objeto 
+    E não informo o campo Nome
+    QUANDO aperto em “Salvar” 
+    ENTÃO O sistema deve exibir a mensagem informando “O Nome do grupo de objeto é obrigatório.” 
+    E o cadastro do grupo de objeto não deve ser realizado.
 
-  Critério 2 – Nome já cadastrado no sistema
-  DADO QUE é exibida a tela de cadastro de grupo de objeto 
-  E informo o campo Nome que já está cadastrado no sistema
-  QUANDO aperto em “Salvar” 
-  ENTÃO O sistema deve exibir a mensagem informando “O Nome do grupo de objeto já está cadastrado no 
-  sistema” 
-  E o cadastro do grupo de objeto não deve ser realizado.
+    Critério 3 – Nome já cadastrado no sistema
+    DADO QUE é exibida a tela de cadastro de grupo de objeto 
+    E informo o campo Nome que já está cadastrado no sistema
+    QUANDO aperto em “Salvar” 
+    ENTÃO O sistema deve exibir a mensagem informando “O Nome do grupo de objeto já está cadastrado no 
+    sistema” 
+    E o cadastro do grupo de objeto não deve ser realizado.
      
 
 ES02.Definir acessos de um usuario
 
 SENDO um funcionário EU QUERO definir quais os objetos que um usuario pode acessar PARA que, em momento oportuno, um usario veja quais objetos ele pode solicitar.
 
-  Critério 1: Definindo acessos - Dados Válidos 
-  DADO QUE é exibida a tela de cadastro de grupo de usario
-  E seleciono um grupo de objetos
-  QUANDO apertar no botão “Salvar”
-  ENTÃO O sistema deve exibir a mensagem informando que o grupo de objeto foi adicionado com sucesso.
-  E o cadastro da acesso deve ser realizado.
+    Critério 1: Definindo acessos - Dados Válidos 
+    DADO QUE é exibida a tela de cadastro de grupo de usario
+    E seleciono um grupo de objetos
+    QUANDO apertar no botão “Salvar”
+    ENTÃO O sistema deve exibir a mensagem informando que o grupo de objeto foi adicionado com sucesso.
+    E o cadastro da acesso deve ser realizado.
 
 
 ## Sprint 4
