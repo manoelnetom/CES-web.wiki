@@ -354,14 +354,20 @@ Período: 14/10/2017
          Funcionario - adicionar, remover um usuario;adicionar, remover um grupo de usuario e adicionar um usuario ao grupo; adicionar, editar, remover um objeto; ;adicionar, remover um grupo de objeto e adicionar um objeto ao grupo;Definir acessos aos objetos; reservar , Retirar/Devolver um objeto; Ver detalhes da Movimentação do objeto, Cancelar uma reserva.
 
 
-2.Reservar objeto
-   Como um usuario atenticado no sistema Eu quero poder fazer uma reserva de um objeto.
+2. ES01  **Reservar objeto**
+
+  Como um usuario atenticado no sistema Eu quero poder fazer uma reserva de um objeto.
 
    Regras:
+
     1. O usuario só pode reservar um objeto que tenha direitos de acesso.
+
     2. O objeto que já tem uma reserva não pode ser reservado novamente.
+
     3. O objeto deve está disponível.
+
     4. O usario deve indicar o objeto que deseja reservar e informar a data e hora da reserva.
+
 
 ## Sprint 5
 
