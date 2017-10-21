@@ -16,11 +16,11 @@ realizar
 
      Envolvidos: Alonso, Victor e Emanuel
 
-       - SENDO um usuario EU QUERO cadastrar um tipo de objeto PARA depois associá-lo a um objeto. De       forma que eu possa identificar a categoria a qual o objeto pertence.
+       - SENDO um usuario EU QUERO cadastrar um tipo de objeto PARA depois associá-lo a um objeto. De forma que eu possa identificar a categoria a qual o objeto pertence.
 
       Pré-condição: O usuário deve estar autenticado e possuir permissão de adicionar novos tipos de objetos
      
-   ```
+  
       Critério 1: Cadastro de Tipo de Objetos - Dados Válidos
       DADO QUE é exibida a tela de cadastro de tipo de objeto 
       E informo o campo nome
