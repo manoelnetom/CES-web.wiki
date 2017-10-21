@@ -110,10 +110,12 @@ realizar
      ES01.**Cadastrar Usuário**
      
      Envolvidos:  Alex e Jonathan e Emanuel
-
-     SENDO um administrador EU QUERO cadastrar um usuário 
-     E definir o perfil deste usuário (aluno, professor, funcionário) 
-     PARA que eu possa associá-lo a grupo que definirá suas permissões iniciais de acesso ao Sistema
+     
+     SENDO um usuário EU QUERO cadastrar um usuário 
+     de acordo com seu perfil (aluno, professor, funcionário) 
+     PARA que o sistema possa  definir posteriormente suas permissões iniciais de acesso ao Sistema
+     
+     Pré-condição: O usuário deve estar autenticado e possuir permissão de adicionar novos usuários
 
      ```  
     Critério 1: Cadastro de usuário - Dados Válidos 
@@ -199,7 +201,7 @@ realizar
 
      Envolvidos: Alonso, Victor
 
-    SENDO um administrador EU QUERO cadastrar um grupo de usuário 
+    SENDO um funcionario EU QUERO cadastrar um grupo de usuário 
      PARA que eu possa em momento posterior adicionar participantes e definir as permissões de acesso ao sistema.
      ```  
     Critério 1: Cadastro grupo de usuário - Dados Válidos 
@@ -229,8 +231,11 @@ realizar
      Envolvidos : Andreus e Helislana
      SENDO um usuário EU QUERO editar os dados de usuário
      PARA que eu possa manter as informações atualizadas
+
+     Pré-condição: O usuário deve estar autenticado e possuir permissão de adicionar editar os dados de usuário
+
      ```
-    Critério 1: Edição de usuário por um administrador - dados válidos
+    Critério 1: Edição de usuário - dados válidos
     DADO QUE é exibida a tela de pesquisa de usuário
     E informo a matricula ou o nome
     E acesso os detalhes do usuário
@@ -260,6 +265,7 @@ realizar
     SENDO um administrador EU QUERO inativar um grupo de usuário 
     PARA que os participantes não consigam mais ter acesso a determinadas permissões
 
+    Pré-condição: O usuário deve estar autenticado e possuir permissão de adicionar desativar um grupo de usuário
     ```
     Critério 1: Desativar um grupo - Dados Validos
     DADO QUE é exibida a tela de pesquisa de grupos de usuários
@@ -273,71 +279,53 @@ realizar
 
 * Deadline: 08/10/2017
 
-  1. Adicionar permissão Objeto x grupo de usuário
+  1. Adicionar grupo de Objeto x grupo de usuário
 
-ES01.Cadastro de Permissões
-SENDO um administrador EU QUERO criar permissões E associar objetos PARA que eu possa definir quais grupos de usuários terão permissão de acesso estes objetos.
+   ES01 - **Cadastrar grupo de objeto**
 
-Critério 1: Cadastro de Permissão associando a grupos E objetos existentes - Dados Válidos 
-DADO QUE é exibida a tela de cadastro de permissão 
-E informo a descrição
-E informo o grupo
-E informo o objeto
+    Envolvidos:
+    SENDO um funcionario EU QUERO cadastrar um grupo de objeto 
+    PARA que eu possa em momento posterior definir que será permitido acesso a todos os objetos que pertencem ao grupo
+
+    Campos: nome
+    Pré-condição: O usuário deve estar autenticado e possuir permissão de adicionar novos grupos de objetos
+    
+     ```  
+    Critério 1: Cadastro grupo de usuário - Dados Válidos 
+    DADO QUE é exibida a tela de cadastro de grupo de objeto
+    E informo o nome
+    QUANDO apertar no botão “Salvar”
+    ENTÃO O sistema deve exibir a mensagem informando “O grupo de usuário <nome do grupo do usuário> foi adicionado com sucesso
+    E o cadastro do grupo usuário deve ser realizado
+
+     Critério 2 – Nome não informado 
+     DADO QUE é exibida a tela de cadastro de grupo de objeto 
+     E não informo o campo Nome
+     QUANDO aperto em “Salvar” 
+     ENTÃO O sistema deve exibir a mensagem informando “O Nome do grupo de usuário é obrigatório.” 
+     E o cadastro do grupo de usuário não deve ser realizado.
+
+     Critério 2 – Nome já cadastrado no sistema
+     DADO QUE é exibida a tela de cadastro de grupo de objeto 
+     E informo o campo Nome que já está cadastrado no sistema
+     QUANDO aperto em “Salvar” 
+     ENTÃO O sistema deve exibir a mensagem informando “O Nome do grupo de usuário já está cadastrado no 
+     sistema” 
+     E o cadastro do grupo de usuário não deve ser realizado.
+     ```
+```
+
+ES02.Definir acessos de um usuario
+SENDO um funcionário EU QUERO definir quais os objetos que um usuario pode acessar PARA que, em momento oportuno, um usario veja quais objetos ele pode solicitar.
+```
+Critério 1: Definindo acessos - Dados Válidos 
+DADO QUE é exibida a tela de cadastro de grupo de usario
+E seleciono um grupo de objetos
 QUANDO apertar no botão “Salvar”
-ENTÃO O sistema deve exibir a mensagem informando “A permissão <nome do permissão> foi adicionado com sucesso.
-E o cadastro da Permissão deve ser realizado.
+ENTÃO O sistema deve exibir a mensagem informando que o grupo de objeto foi adicionado com sucesso.
+E o cadastro da acesso deve ser realizado.
 
-Critério 2: Descrição já existente 
-DADO QUE é exibida a tela de permissão
-E informa o campo descrição cujo valor já existe no sistema
-QUANDO apertar no botão “Salvar”
-ENTÃO O sistema deve exibir a mensagem informando “A descrição informada já existe no sistema"
-
-Critério 3: Descrição não informada
-DADO QUE é exibida a tela de permissão
-E não informo o campo Descrição
-QUANDO apertar no botão “Salvar”
-ENTÃO O sistema deve exibir a mensagem informando “A descrição deve ser informada"
-
-Critério 4 – Permissão sem objeto associado 
-DADO QUE é exibida a tela de permissão
-E não informo o campo Objeto
-QUANDO aperto em “Salvar” 
-ENTÃO O sistema deve exibir a mensagem informando “O Objeto da permissão é obrigatório.” 
-E o cadastro da permissão não deve ser realizado.
-
-ES02.Associar Permissão a Grupo
-SENDO um administrador EU QUERO associar permissões a grupos PARA que eu possa definir quais grupos de usuários terão permissão de acesso estes objetos.
-
-Critério 1: Cadastro de Associação de Grupos e permissões  associando a grupos E permissões existentes - Dados Válidos 
-DADO QUE é exibida a tela de cadastro de permissão 
-E informo a descrição
-E informo o grupo
-E informo a permissão
-QUANDO apertar no botão “Salvar”
-ENTÃO O sistema deve exibir a mensagem informando “A associação de Grupos e permissões <nome da associação> foi adicionado com sucesso.
-E o cadastro da Associação deve ser realizado.
-
-
-Critério 2: Associação já existente 
-DADO QUE é exibida a tela de associação
-E informa o grupo
-E informo a permissão ja associada ao grupo
-QUANDO apertar no botão “Salvar”
-ENTÃO O sistema deve exibir a mensagem informando “A permissão informada já está associada ao grupo"
-
-Critério 3: Grupo não informado
-DADO QUE é exibida a tela de associação
-E não informo o campo Grupo
-QUANDO apertar no botão “Salvar”
-ENTÃO O sistema deve exibir a mensagem informando “O Grupo deve ser informada"
-
-Critério 4: Descrição não informada
-DADO QUE é exibida a tela de permissão
-E não informo o campo Permissão
-QUANDO apertar no botão “Salvar”
-ENTÃO O sistema deve exibir a mensagem informando “A Permissão deve ser informada"
-
+```
 
 
 ## Sprint 4
@@ -345,6 +333,16 @@ ENTÃO O sistema deve exibir a mensagem informando “A Permissão deve ser info
 Período: 14/10/2017
 
 1.Layout Público
+ES01 - **Login publico**
+     Como usuário externo, devo conseguir logar no sistema para ter acesso as suas funcionalidades.    
+
+ES02 - **Associar Permissoes iniciais de usuario**
+     Como programador Eu quero definir as permissoes de acesso de um usuário ao sistema no momento de seu cadastro. 
+     
+     - Permissões iniciais de acesso
+         Aluno - Reservar, Retirar um objeto, Editar suas informações de usuário
+         Professor - Reservar, Retirar/Devolver um objeto; Ver detalhes da Movimentação do objeto, Cancelar uma reserva.
+         Funcionario - adicionar, remover um usuario;adicionar, remover um grupo de usuario e adicionar um usuario ao grupo; adicionar, editar, remover um objeto; ;adicionar, remover um grupo de objeto e adicionar um objeto ao grupo;Definir acessos aos objetos; reservar , Retirar/Devolver um objeto; Ver detalhes da Movimentação do objeto, Cancelar uma reserva.
 
 2.Reservar objeto
 
